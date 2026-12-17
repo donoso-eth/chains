@@ -1,0 +1,23 @@
+{
+  "name": "IEUM Chain",
+  "chain": "IEUM",
+  "rpc": ["https://irpc.aah.name"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "IEUM",
+    "symbol": "IEUM",
+    "decimals": 18
+  },
+  "infoURL": "https://iem.aah.name",
+  "shortName": "c4ei",
+  "chainId": 21004,
+  "networkId": 21004,
+  "redFlags": ["reusedChainId"],
+  "explorers": [
+    {
+      "name": "IEUM Explorer",
+      "url": "https://iem.aah.name",
+      "standard": "EIP3091"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Haust Mainnet",
+  "title": "Haust Mainnet",
+  "chain": "Haust",
+  "rpc": [],
+  "faucets": [],
+  "status": "deprecated",
+  "features": [{ "name": "EIP155" }],
+  "nativeCurrency": {
+    "name": "HAUST",
+    "symbol": "HAUST",
+    "decimals": 18
+  },
+  "infoURL": "https://haust.network/",
+  "shortName": "haust",
+  "chainId": 938,
+  "networkId": 938,
+  "icon": "haust",
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-1",
+    "bridges": [{ "url": "https://haust-network-bridge.eu-north-2.gateway.fm" }]
+  }
+}
